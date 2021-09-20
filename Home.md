@@ -1,0 +1,2 @@
+Welcome to the Community_CircuitPython_TCA9534 wiki!
+& "${Env:PROGRAMFILES(X86)}\Google\Chrome Remote Desktop\CurrentVersion\remoting_start_host.exe" --code="4/0AX4XfWiDLWwZLRmkYmTY177y8eC69TwS4ryIMQhVw8PlTGjdWm2VaMQwwouW8hyntntKLw" --redirect-url="https://remotedesktop.google.com/_/oauthredirect" --name=$Env:COMPUTERNAME
